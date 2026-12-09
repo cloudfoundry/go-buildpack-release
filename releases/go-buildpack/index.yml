@@ -201,6 +201,8 @@ builds:
     version: 1.9.26
   db227cb0-4897-49f7-aa41-44335c6b7f36:
     version: 1.7.19
+  dea86a77-fd41-48c0-4023-08eef2f97ab1:
+    version: 1.11.3
   e03460f1-9c6c-4b7f-6e7c-df40934a1eae:
     version: 1.9.3
   e3c22e36-7252-4465-7f83-1afe4e405c06:
