@@ -1,0 +1,27 @@
+name: go-buildpack
+version: 1.12.0
+commit_hash: 86b3cec
+uncommitted_changes: false
+jobs:
+- name: go-buildpack
+  version: 808b522db577bd65e019a5d16686194f5f07c5528943fd4eda32079cfe65cf2c
+  fingerprint: 808b522db577bd65e019a5d16686194f5f07c5528943fd4eda32079cfe65cf2c
+  sha1: sha256:6427e28c3646bae5733d2a2972ec704c1f86d8da2745e44c634663ffb4d02c4d
+  packages:
+  - go-buildpack-cflinuxfs5
+  - go-buildpack-cflinuxfs4
+packages:
+- name: go-buildpack-cflinuxfs4
+  version: f1361ff7faba0e19d0cf4dcb1301377bfd21afc1cac2c7720e47e682d97be975
+  fingerprint: f1361ff7faba0e19d0cf4dcb1301377bfd21afc1cac2c7720e47e682d97be975
+  sha1: sha256:4cb19a04b77da9990e4eb86dacd77c5c1443a453a28aaaf67f5b081febab3558
+  dependencies: []
+- name: go-buildpack-cflinuxfs5
+  version: 4e6698fb7d0c667e1c5672482427f6293bad0001d9f1658c8d22cb473b1d558f
+  fingerprint: 4e6698fb7d0c667e1c5672482427f6293bad0001d9f1658c8d22cb473b1d558f
+  sha1: sha256:c2b7f32e42e80f1b46fe8ec2cd874668723c0da7f736ff41137000f8f5576ce3
+  dependencies: []
+license:
+  version: b8a675d2320bb49c44ee34a923c75e20c301640a3bae4134563f4f424d7e1796
+  fingerprint: b8a675d2320bb49c44ee34a923c75e20c301640a3bae4134563f4f424d7e1796
+  sha1: sha256:4b7319ecfc45174efcb9cc703775311e255817a297f33f7f2870d652ec555a26

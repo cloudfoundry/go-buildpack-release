@@ -69,6 +69,8 @@ builds:
     version: 1.9.15
   4feede59-7686-4eb8-4592-b6c2424b8053:
     version: 1.9.21
+  5071b262-3e30-4015-6e10-87b14f539864:
+    version: 1.12.0
   547648de-d85c-49d8-6a9f-92baadad9cc8:
     version: 1.9.46
   547786db-e771-476d-6802-7d1be85d9a30:
