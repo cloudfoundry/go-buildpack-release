@@ -1,8 +1,8 @@
-go-buildpack/go_buildpack-cflinuxfs4-v1.11.3.zip:
-  size: 5931252
-  object_id: e16235ea-438d-4afd-65cb-a635546af6bb
-  sha: sha256:6195075906242359325d6e7c44f0b7dae8d85d0faf10af67ca0c83a53bbec5a0
-go-buildpack/go_buildpack-cflinuxfs5-v1.11.3.zip:
-  size: 5931254
-  object_id: fd3236ce-777c-4091-706e-d35a97fd5ede
-  sha: sha256:dbe6d9376be75c32a04932d3c7dae45d89bbee3898ca936203a3a795fd846d23
+go-buildpack/go_buildpack-cflinuxfs4-v1.12.0.zip:
+  size: 5931276
+  object_id: 2ecc229a-cf6b-43fd-46a5-79ae36388858
+  sha: sha256:7717225a462849e9ac4ebbd5f27063b22127789fd03cbd63dc5b2ee65d2dd753
+go-buildpack/go_buildpack-cflinuxfs5-v1.12.0.zip:
+  size: 5931284
+  object_id: 061b42f9-16cf-48c3-6345-fec2af36825d
+  sha: sha256:d9a69c6191c56036540554b826407c68a074cf2b834e1d242c7613f3398ace64
